@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greenden - Products</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-green-50 text-gray-800 font-sans flex flex-col min-h-screen">
+
+    <!-- Navigation Bar -->
+    <nav class="bg-green-700 text-white p-4 sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold tracking-wide">Greenden</h1>
+            <ul class="flex space-x-6 text-lg">
+                <li><a href="index.html" class="hover:text-green-200 transition">Home</a></li>
+                <li><a href="products.html" class="border-b-2 border-white pb-1 font-semibold">Products</a></li>
+                <li><a href="contact.html" class="hover:text-green-200 transition">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container mx-auto py-12 px-4 flex-grow">
+        <div class="text-center max-w-xl mx-auto mb-12">
+            <h2 class="text-3xl font-extrabold text-green-800 mb-3">Our Green Collection</h2>
+            <p class="text-gray-600">Explore our neat grid layout of indoor plants curated carefully to clear toxins and elevate aesthetic values.</p>
+        </div>
+
+        <!-- Responsive Products Grid Layout -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+            
+            <!-- Product Card 1 -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 border border-green-100 flex flex-col">
+                <div class="bg-green-200 h-48 w-full flex items-center justify-center text-5xl">🌿</div>
+                <div class="p-5 flex-grow flex flex-col">
+                    <h3 class="font-bold text-xl text-gray-900 mb-1">Snake Plant</h3>
+                    <p class="text-xs text-green-600 font-semibold uppercase tracking-wider mb-2">Indoor / Low Light</p>
+                    <p class="text-sm text-gray-600 mb-4 flex-grow">An excellent air purifier that requires minimal watering and maintenance.</p>
+                    <div class="flex items-center justify-between mt-auto pt-4 border-t border-gray-100">
+                        <span class="text-lg font-bold text-green-700">$15.00</span>
+                        <button class="bg-green-700 hover:bg-green-800 text-white text-sm px-4 py-2 rounded-lg font-semibold transition">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 2 -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 border border-green-100 flex flex-col">
+                <div class="bg-green-200 h-48 w-full flex items-center justify-center text-5xl">🌱</div>
+                <div class="p-5 flex-grow flex flex-col">
+                    <h3 class="font-bold text-xl text-gray-900 mb-1">Monstera Deliciosa</h3>
+                    <p class="text-xs text-green-600 font-semibold uppercase tracking-wider mb-2">Indoor / Bright Light</p>
+                    <p class="text-sm text-gray-600 mb-4 flex-grow">Famous for its dramatic iconic leaf cuts, adding a tropical feel to any room.</p>
+                    <div class="flex items-center justify-between mt-auto pt-4 border-t border-gray-100">
+                        <span class="text-lg font-bold text-green-700">$28.00</span>
+                        <button class="bg-green-700 hover:bg-green-800 text-white text-sm px-4 py-2 rounded-lg font-semibold transition">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 3 -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 border border-green-100 flex flex-col">
+                <div class="bg-green-200 h-48 w-full flex items-center justify-center text-5xl">🌵</div>
+                <div class="p-5 flex-grow flex flex-col">
+                    <h3 class="font-bold text-xl text-gray-900 mb-1">Succulent Trio</h3>
+                    <p class="text-xs text-green-600 font-semibold uppercase tracking-wider mb-2">Desk Plant / Sun</p>
+                    <p class="text-sm text-gray-600 mb-4 flex-grow">A miniature collection of three cute, resilient succulents ideal for workstations.</p>
+                    <div class="flex items-center justify-between mt-auto pt-4 border-t border-gray-100">
+                        <span class="text-lg font-bold text-green-700">$12.00</span>
+                        <button class="bg-green-700 hover:bg-green-800 text-white text-sm px-4 py-2 rounded-lg font-semibold transition">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 4 -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 border border-green-100 flex flex-col">
+                <div class="bg-green-200 h-48 w-full flex items-center justify-center text-5xl">🌴</div>
+                <div class="p-5 flex-grow flex flex-col">
+                    <h3 class="font-bold text-xl text-gray-900 mb-1">Areca Palm</h3>
+                    <p class="text-xs text-green-600 font-semibold uppercase tracking-wider mb-2">Living Room / Humid</p>
+                    <p class="text-sm text-gray-600 mb-4 flex-grow">Feathery, arching fronds that double up as an efficient natural humidifier.</p>
+                    <div class="flex items-center justify-between mt-auto pt-4 border-t border-gray-100">
+                        <span class="text-lg font-bold text-green-700">$35.00</span>
+                        <button class="bg-green-700 hover:bg-green-800 text-white text-sm px-4 py-2 rounded-lg font-semibold transition">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-6 text-center text-sm border-t border-gray-800 mt-12">
+        <p>&copy; 2026 Greenden. Designed with Tailwind CSS. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
